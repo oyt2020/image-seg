@@ -1,0 +1,7 @@
+venv/
+.idea/
+__pycache__/
+*.pyc
+# 데이터셋이나 가중치 파일이 크다면 추가
+datasets/
+*.pt
